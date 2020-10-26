@@ -1,1 +1,0 @@
-<p><a href"https://github.com/superdextor/SpiderBeGone/wiki/Home">Return home</a></p>
