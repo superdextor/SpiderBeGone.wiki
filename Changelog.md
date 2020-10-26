@@ -1,4 +1,3 @@
-<h1>Changelog</h1>
 <h3>History of new features & bug fixes</h3>
 <h2>Version 1.0</h2>
 Built the game engine. Vroom!
