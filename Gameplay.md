@@ -38,3 +38,35 @@ Each increase the amount and intensity of spiders.<br/>
   Movement: Flies towards spiders in front.<br/>
   Points: -<br/>
   Spawn rate: Every 250 points
+<hr>
+<h2>Difficulty</h2>
+Four difficulties are available. Each determines the amount and intensity of Spiders.<br/>
+<br/>
+ <table style="width:100%">
+  <caption>Difficulties</caption>
+  <tr>
+    <th>Difficulty</th>
+    <th>Limit</th>
+    <th>Rate</th>
+  </tr>
+  <tr>
+    <td><b>Easy</b></td>
+    <td>8</td>
+    <td>2s</th>
+  </tr>
+  <tr>
+    <td><b>Normal</b></td>
+    <td>10</td>
+    <td>1.25s</td>
+  </tr>
+  <tr>
+    <td><b>Hard</b></td>
+    <td>25</td>
+    <td>0.75s</td>
+  </tr>
+  <tr>
+    <td><b>Extreme</b></td>
+    <td>127</td>
+    <td>0.4s</td>
+  </tr>
+</table>
