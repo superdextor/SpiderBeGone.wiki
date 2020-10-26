@@ -17,3 +17,24 @@ Four difficulties are currently available:<br/>
 Easy - Normal - Hard - Extreme<br/>
 Each increase the amount and intensity of spiders.<br/>
 <br/>
+<h2>Creatures</h2>
+<ul>
+<li><b>Spider</b><br/>
+  Type: Enemy<br/>
+  Movement: Crawls down, towards the player.<br/>
+  Points: 15<br/>
+  Spawn rate: 2/3 (66%)<br/>
+</li>
+<li><b>Jumping Spider</b><br/>
+  Type: Enemy<br/>
+  Movement: Leaps down, towards the player.<br/>
+  Points: 20<br/>
+  Spawn rate: 1/3 (33%)<br/>
+</li>
+<li><b>Bat</b><br/>
+  Type: Ally<br/>
+  Movement: Flies towards spiders in front.<br/>
+  Points: -<br/>
+  Spawn rate: Every 250 points<br/>
+</li>
+</ul>
