@@ -1,0 +1,1 @@
+<h2><a href"https://github.com/superdextor/SpiderBeGone/wiki/Index">To Index</a></h2>
