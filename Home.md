@@ -4,6 +4,6 @@
 <li>Gameplay</li>
 <li>Changelog</li>
 <li>Code</li>
-<li><a href"">Credits</a></li>
+<li><a href"https://github.com/superdextor/SpiderBeGone/wiki/Credits/">Credits</a></li>
 </ul>
 </h2>
