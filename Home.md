@@ -8,6 +8,15 @@ To use: position the can by holding the "Left Arrow" or "Right Arrow" keys.<br/>
 Then: hold down the "Space" key to release a spray of green poison.<br/>
 Make sure have enough charge is available, indicated at the bottom left.<br/>
 <hr>
+<h2>Hud</h2>
+<img src="https://i.imgur.com/K1oTlUQ.png" alt="spg_hud.png"><br/>
+Note: elements have been underlined to assist with identification.<br/>
+The Hud tracks critical information for maximizing Spiders to be gone.<br/>
+Spiders yield points when killed, added to the score (cyan underline).<br/>
+Kills are also displayed on the Hud (purple underline).<br/>
+If a Spider manages to crawl behind the Hud. One life is lost.<br/>
+When the lives (pink underline) runs out, it's Game Over.<br/>
+The Spray Can's charge is also shown (red underline).<br/>
 <h2>Creatures</h2>
 <table><tr><td>
 <h4>Spider</h4>
