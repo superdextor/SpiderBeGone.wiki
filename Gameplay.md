@@ -1,25 +1,29 @@
 <h3>Plenty of tactical stuff</h3>
 <h2>Creatures</h2>
+<table><tr><td>
 <h4>Spider</h4>
 <img src="https://i.imgur.com/S0vRVhd.png"><br/>
   Type: Enemy<br/>
   Movement: Crawls down, towards the player.<br/>
   Points: 15<br/>
   Spawn rate: 2/3 (66%)
-<hr>
+</td></tr></table>
+<table><tr><td>
 <h4>Jumping Spider</h4>
 <img src="https://i.imgur.com/YCnRJev.png"><br/>
   Type: Enemy<br/>
   Movement: Leaps down, towards the player.<br/>
   Points: 20<br/>
   Spawn rate: 1/3 (33%)
-<hr>
+</td></tr></table>
+<table><tr><td>
 <h4>Bat</h4>
 <img src="https://i.imgur.com/mQgiClK.png"><br/>
   Type: Ally<br/>
   Movement: Flies towards spiders in front.<br/>
   Points: -<br/>
   Spawn rate: Every 250 points
+</td></tr></table>
 <hr>
 <h2>Difficulty</h2>
 The tougher the difficulty, the faster points can be gained, at the expense of reaction time.<br/>
@@ -73,3 +77,10 @@ Phase 2 at 50 kills<br/>
 Phase 3 at 100 kills<br/>
 Phase 4 at 200 kills<br/>
 Phase 5 at 500 kills<br/>
+<hr>
+<h2>Scoreboard</h2>
+<img src="https://i.imgur.com/n0WzJIh.png" alt="spg_sb_ref.png"><br/>
+The scoreboard contains the Top 5 Players who played Spider Be Gone locally.<br/>
+Each entry contains a name, points earned, kill count, & difficulty (represented by the name color).<br/>
+If a player has enough points when they die or give up, they will be added to the scoreboard.<br/>
+A name can have up to 10 letters on the scoreboard.
