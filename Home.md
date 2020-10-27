@@ -1,4 +1,13 @@
-<h3>Plenty of tactical stuff</h3>
+<h1>Spider Be Gone Wiki</h1>
+<h2>How to Play</h2>
+Once in-game: try to defeat as many Spiders as possible before running out of lives.<br/>
+Squish spiders by moving the cursor over them and clicking.<br/>
+Spiders can also be defeated with the Spray Can, located around the bottom<br/>
+<img src="https://i.imgur.com/frWyxLh.png" alt="spg_spray_can.png"><br/>
+To use: position the can by holding the "Left Arrow" or "Right Arrow" keys.<br/>
+Then: hold down the "Space" key to release a spray of green poison.<br/>
+Make sure have enough charge is available, indicated at the bottom left.<br/>
+<hr>
 <h2>Creatures</h2>
 <table><tr><td>
 <h4>Spider</h4>
