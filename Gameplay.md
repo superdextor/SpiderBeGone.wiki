@@ -40,33 +40,54 @@ Each increase the amount and intensity of spiders.<br/>
   Spawn rate: Every 250 points
 <hr>
 <h2>Difficulty</h2>
-Four difficulties are available. Each determines the amount and intensity of Spiders.<br/>
-<br/>
+The tougher the difficulty, the faster points can be gained, at the expense of reaction time.<br/>
+<h3>Changing the Difficulty</h3>
+To select a difficulty: pause the game by pushing "Escape".<br/>
+Next: highlight Difficulty via "Up Arrow" & "Down Arrow" or "W" & "S".<br/>
+Then: in the select menu, use "Left Arrow" & "Right Arrow" or "A" & "D" to choose new a difficulty.<br/>
+Finally: press "Enter" or "Space" to confirm. Note: changing the difficulty will restart any active round.<br/>
+<h3>Difficulty list</h3>
  <table style="width:100%">
-  <caption>Difficulties</caption>
   <tr>
     <th>Difficulty</th>
-    <th>Limit</th>
-    <th>Rate</th>
+    <th>Icon</th>
+    <th>Spider Limit</th>
+    <th>Spawn Frequency</th>
   </tr>
   <tr>
     <td><b>Easy</b></td>
+    <td><img src="https://i.imgur.com/6RNm6XG.png" alt="spg_dif_easy"></td>
     <td>8</td>
-    <td>2s</th>
+    <td>2000ms</th>
+
   </tr>
   <tr>
     <td><b>Normal</b></td>
+    <td><img src="https://i.imgur.com/ZOWAw8L.png" alt="spg_dif_normal"></td>
     <td>10</td>
-    <td>1.25s</td>
+    <td>1250ms</td>
+
   </tr>
   <tr>
     <td><b>Hard</b></td>
+    <td><img src="https://i.imgur.com/zycQ6B5.png" alt="spg_dif_hard"></td>
     <td>25</td>
-    <td>0.75s</td>
+    <td>750ms</td>
+
   </tr>
   <tr>
     <td><b>Extreme</b></td>
+    <td><img src="https://i.imgur.com/DUe1yBB.png" alt="spg_dif_extreme"></td>
     <td>127</td>
-    <td>0.4s</td>
+    <td>400ms</td>
+    
   </tr>
 </table>
+<br/>
+<h3>Phases</h3>
+As the game progresses, the phase will gradually increase. This will increase the intensity and adjust the Hud color. The phase is determined by the kill counter.<br/>
+Phase 1 at 20 kills<br/>
+Phase 2 at 50 kills<br/>
+Phase 3 at 100 kills<br/>
+Phase 4 at 200 kills<br/>
+Phase 5 at 500 kills<br/>
