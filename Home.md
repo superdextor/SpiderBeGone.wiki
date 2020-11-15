@@ -1,4 +1,16 @@
 <h1>Spider Be Gone Wiki</h1>
+<br/>
+<h2>Contents</h2>
+<b><ul>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#how-to-play">How to play</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#hud">Hud</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#creatures">Creatures</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#changing-the-difficulty">Changing the Difficulty</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#difficulty-list">Difficulty list</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#phases">Phases</a></li>
+<li><a href="https://github.com/superdextor/SpiderBeGone/wiki#scoreboard">Scoreboard</a></li>
+</ul></b>
+<br/>
 <h2>How to Play</h2>
 Once in-game: try to defeat as many Spiders as possible before running out of lives.<br/>
 Squish spiders by moving the cursor over them and clicking.<br/>
